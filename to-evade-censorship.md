@@ -12,6 +12,7 @@ Web Proxy - CLGT.top - CLGT.one https://clgt.top/proxy.php
 Anonymous View: https://rp1.ssh.town/
 果冻代理下载: https://down.66a.vip/
 果冻域名解析-带给你极致的解析体验: https://dns.66a.net/
+文件加速下载: https://dalao.ru/g/
 
 付费节点
 节点列表 — 灵梦空间 https://reimu.work/user/node
