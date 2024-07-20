@@ -64,3 +64,6 @@ Wayback Machine: https://web.archive.org/save/
 ウェブ魚拓: https://gyo.tc/
 etched: https://etched.page/browse
 
+
+无限免费使用2小时微软Windows云桌面 - 如有乐享: https://51.ruyo.net/18316.html
+Berty · Berty Technologies: https://berty.tech/
