@@ -1,3 +1,31 @@
+
+http://sex169.org   (永久地址)
+『115-ED2k』
+https://activehlj.com/forum.php?mod=forumdisplay&fid=159
+
+https://activehlj.com/forum.php?mod=forumdisplay&fid=93
+
+
+草榴社區的永久域名 （推荐）
+https://t66y.com
+
+https://cl.8232x.xyz/thread0806.php?fid=28
+
+
+https://sukebei.nyaa.si/
+
+https://www.buscdn.shop/
+
+
+PIC
+https://qusjmy.xxtt.info/
+
+https://vccspv.xxtt.info/search/%E5%B0%A4%E5%A6%AE%E4%B8%9D
+
+
+
+===================
+
 Favorite - OneJAV.com - Free JAV Torrents: https://onejav.com/favorite/ybSD0goePoNCTYydYtriaBZrVS4w3S4i4RDsOFnS4sCeQqi9N1Ytvtdj8FgW
 JAVBEE: https://javbee.me/
 JAVBEE: https://javbee.me/
@@ -5,6 +33,8 @@ JavBus - AV磁力連結分享 - 日本成人影片資料庫: https://www.buscdn.
 AI破解原創區 | 草榴社區 - t66y.com: https://cl.8232x.xyz/thread0806.php?fid=28
 『 ＢＴ下载区 』-SEX169 论坛 - Powered by Discuz!: https://activehlj.com/forum.php?mod=forumdisplay&fid=93
 『115-ED2k』-SEX169 论坛 - Powered by Discuz!: https://activehlj.com/forum.php?mod=forumdisplay&fid=159
+
+
 
 
 Browse :: Nyaa: https://nyaa.si/
