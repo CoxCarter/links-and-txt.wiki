@@ -2,3 +2,7 @@
 
 <p class="has-line-data" data-line-start="0" data-line-end="2">主題 爱在黑夜 - FDZ ft. 最原始的討論區: <a href="https://fdzone.org/forum/ubbthreads.php?ubb=userposts&amp;view=started&amp;id=17782">https://fdzone.org/forum/ubbthreads.php?ubb=userposts&amp;view=started&amp;id=17782</a><br>
 WK綜合論壇,WK综合论坛,waikeung,waikeungsitebbs - Powered by Discuz!: <a href="https://wksina.com/forum.php?gid=110">https://wksina.com/forum.php?gid=110</a></p>
+
+<p class="has-line-data" data-line-start="0" data-line-end="3">Latest spicy magazines - SpicyMags.xyz: <a href="https://spicymags.xyz/">https://spicymags.xyz/</a><br>
+OF Stars: <a href="https://ofstar.xyz/">https://ofstar.xyz/</a><br>
+<a href="http://JAV-TORRENT.ORG">JAV-TORRENT.ORG</a>: <a href="https://jav-torrent.org/">https://jav-torrent.org/</a></p>
