@@ -3,9 +3,9 @@
 <a href="https://169bbs.com/forum.php?mod=forumdisplay&amp;fid=217">https://169bbs.com/forum.php?mod=forumdisplay&amp;fid=217</a><br>
 <a href="https://169bbs.com/forum.php?mod=forumdisplay&amp;fid=206">https://169bbs.com/forum.php?mod=forumdisplay&amp;fid=206</a></p>
 <p class="has-line-data" data-line-start="6" data-line-end="7"><a href="https://t66y.com">https://t66y.com</a> (草榴社區的永久域名）</p>
-<p class="has-line-data" data-line-start="8" data-line-end="9"><a href="https://ca.1619x.xyz/thread0806.php?fid=28">https://ca.1619x.xyz/thread0806.php?fid=28</a></p>
+<p class="has-line-data" data-line-start="8" data-line-end="9"><a href="https://ca.xgbrnb.org/thread0806.php?fid=28">https://ca.xgbrnb.org/thread0806.php?fid=28</a></p>
 <p class="has-line-data" data-line-start="10" data-line-end="11"><a href="https://sukebei.nyaa.si/">https://sukebei.nyaa.si/</a></p>
-<p class="has-line-data" data-line-start="12" data-line-end="13"><a href="https://www.buscdn.shop/">https://www.buscdn.shop/</a></p>
+<p class="has-line-data" data-line-start="12" data-line-end="13"><a href="https://www.seedmm.help/">https://www.seedmm.help/</a></p>
 <br>
 <p class="has-line-data" data-line-start="16" data-line-end="26">图片漫画杂志写真<br>
 4KHD - HD Beautiful Girls: <a href="https://www.4khd.com/">https://www.4khd.com/</a> <a href="https://fxcc.cc/">https://fxcc.cc/</a> <a href="https://qusjmy.xxtt.info/">https://qusjmy.xxtt.info/</a><br>
@@ -93,6 +93,10 @@ MissAV | Watch HD JAV Online | Free &amp; High Quality AV: <a href="https://miss
 myAV | Watch HD JAV Online | Free &amp; High Quality AV: <a href="https://myav.com/dm12/en">https://myav.com/dm12/en</a><br>
 Jav HD | Phim sex hd | Sex hay | Jav online chất lượng cao <a href="https://javhdz.vin/">https://javhdz.vin/</a> <a href="https://javhdz.cc/">https://javhdz.cc/</a></p>
 <br>
+Jable.TV | 免費高清AV在線看 | J片 AV看到飽: https://jable.tv/
+<br>
+
+
 <p class="has-line-data" data-line-start="116" data-line-end="121">短视频 直播 ONLYFAN<br>
 😇 WoW - Coub: <a href="https://coub.com/view/3bd4yb">https://coub.com/view/3bd4yb</a><br>
 Chaturflix - The Cam Archive: <a href="https://chaturflix.cam/">https://chaturflix.cam/</a><br>
