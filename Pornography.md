@@ -184,4 +184,4 @@ WeChat ID: bbs_169
 email : 169bbs@gmail.com
 
 
-永久域名：https://www.javbus.com/防屏蔽地址：https://www.dmmbus.ink/防屏蔽地址：https://www.fanbus.ink/防屏蔽地址：https://www.seejav.ink/
+永久域名：https://www.javbus.com/  防屏蔽地址：https://www.dmmbus.ink/  防屏蔽地址：https://www.fanbus.ink/  防屏蔽地址：https://www.seejav.ink/
