@@ -71,3 +71,9 @@ Berty · Berty Technologies: https://berty.tech/
 
 网页工具
 web-archive/docs/README_zh.md at main · Ray-D-Song/web-archive: https://github.com/ray-d-song/web-archive/blob/main/docs/README_zh.md
+
+
+============
+
+虾壳 - GitHub下载加速网站 GitHub Proxy加速器
+https://xiake.pro/
