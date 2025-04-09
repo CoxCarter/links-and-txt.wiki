@@ -1,7 +1,8 @@
 <p class="has-line-data" data-line-start="0" data-line-end="1"><a href="http://sex169.org">http://sex169.org</a> (永久地址)</p>
-<p class="has-line-data" data-line-start="2" data-line-end="5"><a href="https://169bbs.com/forum.php?mod=forumdisplay&amp;fid=192">https://169bbs.com/forum.php?mod=forumdisplay&amp;fid=192</a><br>
-<a href="https://169bbs.com/forum.php?mod=forumdisplay&amp;fid=217">https://169bbs.com/forum.php?mod=forumdisplay&amp;fid=217</a><br>
-<a href="https://169bbs.com/forum.php?mod=forumdisplay&amp;fid=206">https://169bbs.com/forum.php?mod=forumdisplay&amp;fid=206</a></p>
+发布地址 https://allmylinks.com/169bbs
+<p class="has-line-data" data-line-start="2" data-line-end="5"><a href="https://169bbs1.online/forum.php?mod=forumdisplay&amp;fid=192">https://169bbs1.online/forum.php?mod=forumdisplay&amp;fid=192</a><br>
+<a href="https://169bbs1.online/forum.php?mod=forumdisplay&amp;fid=217">https://169bbs1.online/forum.php?mod=forumdisplay&amp;fid=217</a><br>
+<a href="https://169bbs1.online/forum.php?mod=forumdisplay&amp;fid=206">https://169bbs1.online/forum.php?mod=forumdisplay&amp;fid=206</a></p>
 <p class="has-line-data" data-line-start="6" data-line-end="7"><a href="https://t66y.com">https://t66y.com</a> (草榴社區的永久域名）</p>
 <p class="has-line-data" data-line-start="8" data-line-end="9"><a href="https://ca.xgbrnb.org/thread0806.php?fid=28">https://ca.xgbrnb.org/thread0806.php?fid=28</a></p>
 <p class="has-line-data" data-line-start="10" data-line-end="11"><a href="https://sukebei.nyaa.si/">https://sukebei.nyaa.si/</a></p>
