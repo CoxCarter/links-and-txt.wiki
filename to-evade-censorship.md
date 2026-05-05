@@ -29,6 +29,9 @@ GI加速器-灵活游戏时间首选加速器【官网】: https://www.gijsq.com
 Yomi世界加速器 - 双通道加速，可包月，可灵活计时【官网】: https://www.yomiworld.com/  
 小6加速器官网,免费的加速器【官方网站】: https://www.littlesix.mobi/  
   
+给梨加速器-永久免费，专线加速。用给梨，真给力: https://geilijiasu.com/  
+加速器排行榜 - 推荐优秀的游戏加速器品牌: https://www.jsqphb.com/  
+
 Ping | Ping.Sx: https://ping.sx/ping  
 ITDOG - 在线ping_在线tcping_网站测速_HTTP测速_API测速_路由追踪_在线MTR_DNS查询_ITDOG-云邦畅想: https://www.itdog.cn/  
   
