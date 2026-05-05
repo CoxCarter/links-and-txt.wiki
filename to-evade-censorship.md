@@ -66,4 +66,6 @@ Ping | Ping.Sx: https://ping.sx/ping
 ITDOG - 在线ping_在线tcping_网站测速_HTTP测速_API测速_路由追踪_在线MTR_DNS查询_ITDOG-云邦畅想: https://www.itdog.cn/  
 最佳 BrowserScan 指纹检测工具 - 提高您的在线隐私安全 | BrowserScan: https://www.browserscan.net/zh  
   
+Freedom: https://freedom.gov/  
+Grokipedia: https://grokipedia.com/  
   
